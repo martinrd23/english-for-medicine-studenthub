@@ -1,0 +1,387 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Student Hub de English for Medicine & Academic Communication — Academic Plus.">
+<title>Student Hub · English for Medicine</title>
+<style>
+:root{--navy:#17324d;--deep:#0d2f52;--blue:#2e8fb8;--aqua:#eaf6fd;--mint:#eaf7f2;--green:#2f8b69;--yellow:#ffd75e;--cream:#fffdf8;--muted:#61798c;--line:#d7e3eb;--white:#fff;--shadow:0 7px 24px #17324d0c}
+*{box-sizing:border-box}body{margin:0;background:#f6f8f9;color:var(--navy);font-family:Nunito,"Segoe UI",Arial,sans-serif;line-height:1.5}button,input,select{font:inherit}button{cursor:pointer}a{color:inherit}button:focus-visible,a:focus-visible,summary:focus-visible,input:focus-visible{outline:3px solid #2e8fb8;outline-offset:3px}[hidden]{display:none!important}
+.wrap{max-width:1216px;margin:auto;padding:0 28px}.top{background:linear-gradient(110deg,var(--deep),#1b5d8c);color:white}.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-block:17px}.brand{display:flex;align-items:center;gap:12px;font-weight:800;letter-spacing:-.25px}.mark{display:grid;place-items:center;width:43px;height:43px;border-radius:12px;background:var(--yellow);color:var(--deep);font-size:23px;font-weight:900}.brand small{display:block;color:#d6e8f4;font-size:12px;font-weight:500;letter-spacing:0}.top-right{font-size:13px;color:#e4f1f8;white-space:nowrap}
+.tab-shell{background:white;border-bottom:1px solid var(--line);position:sticky;top:0;z-index:10}.tabs{display:flex;gap:8px;overflow:auto;padding-top:8px;scrollbar-width:thin}.tab{display:flex;gap:8px;align-items:center;white-space:nowrap;border:0;border-bottom:3px solid transparent;background:white;color:var(--muted);padding:13px 15px 14px;font-weight:700;font-size:14px}.tab[aria-selected=true]{color:var(--deep);border-bottom-color:var(--blue);background:#f0f8fc}.tab:hover{background:#f2f7fa}.ico{font-size:16px}
+main{padding:28px 0 48px}.panel{animation:appear .22s ease}@keyframes appear{from{opacity:.5;transform:translateY(4px)}to{opacity:1;transform:none}}
+.hero{display:grid;grid-template-columns:1.45fr .8fr;gap:28px;align-items:center;background:linear-gradient(115deg,#fffdf8 58%,#eaf6fd 58%);border:1px solid var(--line);border-radius:26px;padding:36px;box-shadow:var(--shadow)}.eyebrow{font-size:12px;font-weight:800;text-transform:uppercase;letter-spacing:.11em;color:var(--blue);margin:0 0 8px}h1,h2,h3,p{margin-top:0}h1{font-size:clamp(32px,4vw,52px);line-height:1.05;letter-spacing:-1.9px;margin-bottom:12px}h1 em{font-style:normal;background:linear-gradient(transparent 76%,var(--yellow) 76%)}.hero p{max-width:620px;color:#46647b}.studentnames{font-size:15px;font-weight:700;color:var(--navy)!important}.tag{display:inline-flex;align-items:center;gap:6px;background:var(--aqua);color:var(--deep);border:1px solid #cfe6f3;border-radius:30px;padding:5px 11px;font-size:12px;font-weight:700}.hero-card{border:1px solid #c9dfeb;background:#fff;border-radius:20px;padding:23px;box-shadow:var(--shadow)}.hero-card h3{font-size:22px;margin:8px 0}.hero-card p{font-size:13px;margin-bottom:14px}.meter{height:9px;background:#e7eef2;border-radius:100px;overflow:hidden}.meter span{display:block;height:100%;background:linear-gradient(90deg,#2e8fb8,#36a38a);transition:width .2s}.meter-label{display:flex;justify-content:space-between;font-size:13px;font-weight:700;gap:8px;margin-bottom:8px}.primary,.secondary{border:0;border-radius:11px;padding:11px 17px;font-weight:800;font-size:14px;display:inline-flex;align-items:center;justify-content:center;gap:6px;text-decoration:none;line-height:1.35}.primary{background:var(--navy);color:#fff}.primary:hover{background:#245679}.secondary{background:white;border:1px solid var(--line);color:var(--navy)}.secondary:hover{background:var(--aqua)}.hero-actions{display:flex;flex-wrap:wrap;gap:9px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin:20px 0}.stat{border:1px solid var(--line);border-radius:16px;background:#fff;padding:19px;box-shadow:var(--shadow)}.stat strong{display:block;font-size:30px;line-height:1.1;letter-spacing:-.8px}.stat span{font-size:13px;color:var(--muted);font-weight:600}.section-head{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin:0 0 20px}.section-head h2{font-size:30px;letter-spacing:-.8px;line-height:1.15;margin:0 0 5px}.section-head p{margin:0;color:var(--muted);font-size:14px}.underline{width:60px;height:5px;border-radius:20px;background:var(--yellow);margin-bottom:12px}.stack{margin-top:28px}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:14px}.card{background:white;border:1px solid var(--line);border-radius:17px;padding:20px;box-shadow:var(--shadow)}.card h3{font-size:18px;margin-bottom:7px}.card p{color:#526a7d;font-size:14px;margin-bottom:0}.accent{border-top:5px solid var(--blue)}.accent:nth-child(2){border-top-color:var(--green)}.accent:nth-child(3){border-top-color:#d7ac34}.iconbox{display:grid;place-items:center;background:var(--aqua);width:40px;height:40px;border-radius:11px;margin-bottom:12px;font-size:20px}.mix{display:flex;height:10px;overflow:hidden;border-radius:10px;margin:15px 0 10px}.mix div:first-child{width:50%;background:var(--blue)}.mix div:last-child{width:50%;background:var(--green)}.mix-cap{display:flex;justify-content:space-between;gap:12px;font-size:12px;font-weight:700}.callout{padding:18px 21px;border:1px solid #c5e7d8;border-radius:15px;background:var(--mint);display:flex;align-items:center;gap:12px;color:#245a48;font-size:14px}.callout p{margin:0}.muted{color:var(--muted);font-size:13px}
+.block-heading{margin:25px 0 11px;display:flex;align-items:center;gap:11px}.block-heading .blocknum{display:grid;place-items:center;background:var(--deep);color:white;border-radius:10px;width:34px;height:34px;font-weight:800;font-size:13px}.block-heading h3{margin:0;font-size:18px;line-height:1.2}.block-heading small{color:var(--muted);font-size:12px}.lessons{display:grid;grid-template-columns:1fr 1fr;gap:12px}.lesson{background:white;border:1px solid var(--line);border-radius:14px;overflow:hidden}.lesson summary{list-style:none;display:flex;align-items:center;gap:13px;padding:17px 16px;cursor:pointer;min-height:82px}.lesson summary::-webkit-details-marker{display:none}.lesson summary:after{content:"+";margin-left:auto;color:var(--blue);font-size:23px;font-weight:400}.lesson[open] summary:after{content:"−"}.lesson[open] summary{background:#f2f8fc;border-bottom:1px solid var(--line)}.session-num{height:42px;min-width:42px;display:grid;place-items:center;border-radius:11px;background:var(--aqua);font-weight:800;color:var(--deep);font-variant-numeric:tabular-nums}.lesson-name{font-size:15px;font-weight:800;line-height:1.3}.lesson-name small{display:block;color:var(--muted);font-size:12px;font-weight:500;margin-top:4px}.label{display:block;font-size:11px;text-transform:uppercase;letter-spacing:.07em;font-weight:800;color:var(--blue);margin-bottom:2px}.lesson-body{padding:19px;display:grid;gap:12px}.lesson-body p{margin:0;font-size:14px;color:#375267}.goal{padding:12px;background:var(--mint);border-radius:10px}.lesson-body .secondary{justify-self:start}
+.resource-tools{background:#fff;border:1px solid var(--line);border-radius:16px;padding:13px;display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin-bottom:17px}.search{flex:1;min-width:180px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;background:#fafcfd;color:var(--navy)}.filter{border:1px solid var(--line);border-radius:24px;background:#fff;padding:9px 13px;color:var(--muted);font-weight:700;font-size:13px}.filter[aria-pressed=true]{background:var(--navy);border-color:var(--navy);color:white}.resources-list{display:grid;grid-template-columns:1fr 1fr;gap:14px}.resource-card{border:1px solid var(--line);background:white;border-radius:16px;padding:18px;box-shadow:var(--shadow)}.resource-top{display:flex;align-items:center;gap:12px;margin-bottom:16px}.resource-top h3{font-size:16px;line-height:1.3;margin:0 0 3px}.resource-top small{color:var(--muted);font-size:12px}.resource-top .count{margin-left:auto;white-space:nowrap;font-size:12px;font-weight:700;color:var(--muted)}.resource-buttons{display:grid;grid-template-columns:1fr 1fr;gap:9px}.resource-button{display:flex;align-items:center;gap:8px;width:100%;padding:11px 10px;min-height:46px;border-radius:10px;text-align:left;font-size:13px;font-weight:700;text-decoration:none;border:1px solid #e1e8ed;background:#f5f7f8;color:#7a8c9a;line-height:1.2}.resource-button:disabled{cursor:not-allowed;opacity:1}.resource-button .lock{margin-left:auto;font-size:12px;font-weight:400}.resource-button.active{border-color:#b8d9ec;background:var(--aqua);color:var(--deep)}.resource-button.active:hover{background:#d1edf9}.resource-button.active .lock{font-size:17px}.empty{border:1px dashed var(--line);border-radius:15px;background:white;padding:34px;text-align:center;color:var(--muted)}.result-count{font-size:13px;color:var(--muted);margin-bottom:10px}
+.check-card{position:relative;padding-top:22px}.check-card h3{margin:10px 0 8px}.check-card ul{padding-left:20px;color:#46647b;font-size:14px;margin-bottom:0}.pill{display:inline-block;border-radius:20px;background:#eef3f6;color:var(--muted);font-size:12px;font-weight:700;padding:4px 9px;white-space:nowrap}.pill.done{background:var(--mint);color:var(--green)}.pill.ready{background:var(--aqua);color:var(--blue)}.pill.final{background:#fff3c7;color:#826319}
+.table-shell{overflow:auto;background:white;border:1px solid var(--line);border-radius:16px}table{width:100%;min-width:690px;border-collapse:collapse;font-size:14px;text-align:left}th{background:#edf5fa;color:var(--deep);font-size:12px;padding:13px 16px;text-transform:uppercase;letter-spacing:.04em}td{padding:13px 16px;border-top:1px solid #e7edf1;vertical-align:middle}td:first-child{font-weight:800;color:var(--blue)}.schedule-name{font-weight:700}.step{display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start;margin-top:14px}.step b{display:grid;place-items:center;background:#eaf6fd;border-radius:10px;width:34px;height:34px}.step p{margin:0}.foot{padding:20px 0 28px;color:var(--muted);font-size:12px;border-top:1px solid var(--line)}.foot .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}.foot a{font-weight:700;text-decoration:none}.foot a:hover{text-decoration:underline}
+@media(max-width:850px){.hero{grid-template-columns:1fr;background:linear-gradient(140deg,#fffdf8,#eaf6fd);padding:24px;gap:18px}.grid3{grid-template-columns:1fr 1fr}.stats{grid-template-columns:repeat(2,1fr)}.lessons,.resources-list{grid-template-columns:1fr}.top-right{display:none}.wrap{padding-inline:18px}.section-head{align-items:flex-start;flex-direction:column}.hero-card{padding:17px}}@media(max-width:520px){.grid3,.grid2{grid-template-columns:1fr}.wrap{padding-inline:13px}.tab{padding-inline:10px;font-size:13px}.hero{padding:20px}.stat{padding:15px}.stat strong{font-size:25px}.resource-card{padding:13px}.resource-button{padding:10px 8px;font-size:12px}.resource-top .count{font-size:11px}.resource-top h3{font-size:15px}.resource-tools{gap:8px}.search{width:100%;flex-basis:100%}.top .wrap{padding-block:13px}.brand{font-size:15px}.section-head h2{font-size:26px}.mix-cap{font-size:11px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap"><div class="brand"><div class="mark" aria-hidden="true">E</div><div>English with Mr. Rengifo<small>English for Medicine &amp; Academic Communication</small></div></div><div class="top-right">Academic Plus · Student Hub</div></div></header>
+<nav class="tab-shell" aria-label="Secciones del Student Hub"><div class="wrap tabs" role="tablist">
+<button class="tab" id="tab-home" role="tab" aria-controls="home" aria-selected="true"><span class="ico" aria-hidden="true">⌂</span> Start Here</button>
+<button class="tab" id="tab-path" role="tab" aria-controls="path" aria-selected="false" tabindex="-1"><span class="ico" aria-hidden="true">▤</span> Learning Path</button>
+<button class="tab" id="tab-resources" role="tab" aria-controls="resources" aria-selected="false" tabindex="-1"><span class="ico" aria-hidden="true">▣</span> Class Resources</button>
+<button class="tab" id="tab-checkpoints" role="tab" aria-controls="checkpoints" aria-selected="false" tabindex="-1"><span class="ico" aria-hidden="true">✓</span> Checkpoints</button>
+<button class="tab" id="tab-progress" role="tab" aria-controls="progress" aria-selected="false" tabindex="-1"><span class="ico" aria-hidden="true">▥</span> My Progress</button>
+<button class="tab" id="tab-practice" role="tab" aria-controls="practice" aria-selected="false" tabindex="-1"><span class="ico" aria-hidden="true">◉</span> Beyond Classroom</button>
+<button class="tab" id="tab-schedule" role="tab" aria-controls="schedule" aria-selected="false" tabindex="-1"><span class="ico" aria-hidden="true">▦</span> Schedule</button>
+</div></nav>
+<main class="wrap">
+<section class="panel" id="home" role="tabpanel" aria-labelledby="tab-home">
+<div class="hero"><div><div class="eyebrow">Your Student Hub · Academic Plus</div><h1>English for <em>Medicine</em></h1><p class="studentnames">Israel Guerra &amp; Leidy Begazo</p><p>Construyan y consoliden su inglés para comunicarse con seguridad en la vida diaria y en contextos médicos y académicos. Aquí encontrarán su ruta, materiales y próximos pasos.</p><div class="hero-actions"><button class="primary" data-go="resources">Explorar recursos →</button><button class="secondary" data-go="path">Ver programa</button></div></div>
+<div class="hero-card"><span class="tag">Academic Plus</span><h3 id="next-title">Meet the medical professionals</h3><p id="next-caption">Session 01 · Build your foundations</p><div class="meter-label"><span>Recursos publicados</span><span id="hero-count">0 / 56</span></div><div class="meter" id="release-meter" role="progressbar" aria-label="Recursos publicados" aria-valuemin="0" aria-valuemax="56" aria-valuenow="0"><span style="width:0%"></span></div><p class="muted" id="next-update" style="margin-top:12px;margin-bottom:0">Los materiales se habilitarán sesión a sesión.</p></div></div>
+<div class="stats"><div class="stat"><strong>14</strong><span>Sesiones de aprendizaje</span></div><div class="stat"><strong>75 min</strong><span>Por sesión</span></div><div class="stat"><strong>17 h 30</strong><span>Horas cronológicas</span></div><div class="stat"><strong id="completed-count">0 / 14</strong><span>Sesiones completadas</span></div></div>
+<div class="grid2"><div class="card"><h3>Learning balance</h3><p>Inglés general desde las bases, aplicado a situaciones médicas y académicas.</p><div class="mix"><div></div><div></div></div><div class="mix-cap"><span>50% General English</span><span>50% Medical & Academic English</span></div></div><div class="card"><h3>Your learning experience</h3><p>Clases en pareja, actividades con apoyos flexibles y práctica de lectura, escucha y conversación. Los avances se revisan de manera individual.</p></div></div>
+<div class="stack section-head"><div><div class="underline"></div><h2>Your learning blocks</h2><p>Tres etapas de aprendizaje, de los fundamentos a la comunicación académica.</p></div><button class="secondary" data-go="path">Ver las 14 sesiones →</button></div>
+<div class="grid3" id="block-overview"></div>
+<div class="stack callout"><span aria-hidden="true">✓</span><p><b>Todo en un solo lugar.</b> Vuelvan al Hub después de cada sesión: Los recursos se irán habilitando en la pestaña Class Resources.</p></div>
+</section>
+<section class="panel" id="path" role="tabpanel" aria-labelledby="tab-path" hidden>
+<div class="section-head"><div><div class="underline"></div><h2>My Learning Path</h2><p>14 sesiones · Abran cada ficha para conocer qué practicarán y su objetivo comunicativo.</p></div><button class="secondary" id="expand-all">Expandir todas</button></div><div id="path-content"></div>
+</section>
+<section class="panel" id="resources" role="tabpanel" aria-labelledby="tab-resources" hidden>
+<div class="section-head"><div><div class="underline"></div><h2>Class Resources</h2><p>Encuentren todos los materiales por sesión; se activarán a medida que el profesor los publique.</p></div><span class="tag" id="resource-counter">0 de 56 recursos publicados</span></div>
+<div class="resource-tools"><input id="resource-search" class="search" type="search" placeholder="Buscar por sesión o tema..." aria-label="Buscar por sesión o tema"><button class="filter" data-filter="all" aria-pressed="true">Todas</button><button class="filter" data-filter="available" aria-pressed="false">Con recursos</button><button class="filter" data-filter="pending" aria-pressed="false">Pendientes</button></div>
+<p class="result-count" id="resource-results" aria-live="polite"></p><div class="resources-list" id="resource-list"></div></section>
+<section class="panel" id="checkpoints" role="tabpanel" aria-labelledby="tab-checkpoints" hidden>
+<div class="section-head"><div><div class="underline"></div><h2>My Checkpoints</h2><p>Hitos de aprendizaje del programa. Cada evaluación y retroalimentación individual se comunica en privado.</p></div></div>
+<div class="grid2" id="checkpoint-list"></div><div class="stack callout"><span aria-hidden="true">✓</span><p>Evaluaremos el uso del inglés, no los conocimientos médicos. El seguimiento permite adaptar las actividades al progreso de cada estudiante.</p></div>
+</section>
+<section class="panel" id="progress" role="tabpanel" aria-labelledby="tab-progress" hidden>
+<div class="section-head"><div><div class="underline"></div><h2>My Progress</h2><p>Seguimiento compartido de los avances del programa. No incluye resultados ni notas individuales.</p></div></div>
+<div class="grid2"><div class="card"><h3>Sesiones completadas</h3><div class="meter-label"><span>Avance del programa</span><span id="progress-sessions-label">0 / 14</span></div><div class="meter" id="progress-sessions-meter" role="progressbar" aria-label="Sesiones completadas" aria-valuemin="0" aria-valuemax="14" aria-valuenow="0"><span style="width:0%"></span></div></div><div class="card"><h3>Recursos publicados</h3><div class="meter-label"><span>Materiales disponibles</span><span id="progress-resources-label">0 / 56</span></div><div class="meter" id="progress-resources-meter" role="progressbar" aria-label="Recursos publicados" aria-valuemin="0" aria-valuemax="56" aria-valuenow="0"><span style="width:0%"></span></div></div></div>
+<div class="stack table-shell"><table><thead><tr><th>Session</th><th>Lesson</th><th>Speaking goal</th><th>Estado</th></tr></thead><tbody id="progress-rows"></tbody></table></div>
+</section>
+<section class="panel" id="practice" role="tabpanel" aria-labelledby="tab-practice" hidden>
+<div class="section-head"><div><div class="underline"></div><h2>English Beyond the Classroom</h2><p>Pequeñas misiones de práctica autónoma entre sesiones.</p></div></div>
+<div class="grid3"><div class="card accent"><div class="iconbox">◉</div><h3>Academic Listening</h3><p>Escuchen un clip corto de una charla de medicina previamente seleccionado por el profesor.</p><div class="step"><b>1</b><p>Identifiquen el tema y hasta tres palabras conocidas.</p></div><div class="step"><b>2</b><p>Escuchen otra vez para reconocer una idea clave.</p></div><div class="step"><b>3</b><p>Compartan una frase o pregunta sobre lo escuchado.</p></div></div><div class="card accent"><div class="iconbox">▤</div><h3>Scientific Reading</h3><p>Lean un párrafo breve o extracto adaptado de un texto médico del material asignado.</p><div class="step"><b>1</b><p>Revisen el título y predigan el contenido.</p></div><div class="step"><b>2</b><p>Identifiquen términos familiares y la idea principal.</p></div><div class="step"><b>3</b><p>Escriban una oración sencilla que resuma el texto.</p></div></div><div class="card accent"><div class="iconbox">◈</div><h3>Speak &amp; Connect</h3><p>Practiquen una explicación o conversación breve sobre el tema de clase.</p><div class="step"><b>1</b><p>Seleccionen una expresión aprendida.</p></div><div class="step"><b>2</b><p>Utilícenla en una situación cotidiana o profesional.</p></div><div class="step"><b>3</b><p>Graben una respuesta breve para escucharse y mejorar.</p></div></div></div>
+<div class="stack card"><h3>Mini missions by block</h3><div id="missions"></div><button class="secondary" data-go="resources" style="margin-top:14px">Ver recursos de clase →</button></div>
+</section>
+<section class="panel" id="schedule" role="tabpanel" aria-labelledby="tab-schedule" hidden>
+<div class="section-head"><div><div class="underline"></div><h2>My Schedule</h2><p>75 minutos por encuentro. Las fechas y horarios aparecerán cuando estén confirmados.</p></div></div>
+<div class="table-shell"><table><thead><tr><th>Session</th><th>Lesson</th><th>Fecha</th><th>Hora</th><th>Estado</th></tr></thead><tbody id="schedule-rows"></tbody></table></div>
+</section>
+</main>
+<footer class="foot"><div class="wrap"><span>English with Mr. Rengifo · Academic Plus</span><span>Israel Guerra &amp; Leidy Begazo</span></div></footer>
+
+<!-- ACTUALIZACIÓN DEL HUB: editar el objeto resources de la sesión correspondiente. main = Main Resource, game = Game Zone, guide = Reference Guide, exit = Exit Ticket. Dejar "" si no se ha publicado. Para un Reference Guide descargable, colocar el PDF junto a index.html y usar "./Nombre_del_archivo.pdf". date y time solo cuando estén confirmados; status: planned / scheduled / completed. -->
+<script type="application/json" id="hub-data">
+[
+  {
+    "id": 1,
+    "title": "Meet the medical professionals",
+    "grammar": "Verb be; subject pronouns; basic questions",
+    "vocabulary": "Professional roles, university, healthcare, medical specialties",
+    "reading": "Read a short lecturer profile; identify names and roles.",
+    "listening": "Listen to introductions from two speakers; identify roles and institutions.",
+    "speaking": "Introduce yourself and ask your partner about their work. Incluye breve línea de base individual de las tres habilidades.",
+    "practice": "Guided practice: sentence frames with be. Extension challenge: extend answers and ask follow-up questions.",
+    "resources": {
+      "main": "https://martinrd23.github.io/english-for-medicine-mainresource1/",
+      "game": "https://martinrd23.github.io/english-for-medicine-gamezone1/",
+      "guide": "./English_for_Medicine_Session_01_Reference_Guide.pdf",
+      "exit": "https://martinrd23.github.io/english-for-medicine-exitticket1/"
+    },
+    "date": "Sábado 19/12/2026",
+    "time": "6:00 p. m. – 7:15 p. m.",
+    "status": "scheduled"
+  },
+  {
+    "id": 2,
+    "title": "The human body in English",
+    "grammar": "Articles; singular/plural; this/that/these/those",
+    "vocabulary": "Body regions, organs, bones, tissues; vertebra/vertebrae",
+    "reading": "Match labels to a simple anatomy description.",
+    "listening": "Identify body regions from a slow description; notice plural endings.",
+    "speaking": "Describe a diagram and identify structures.",
+    "practice": "Guided practice: label and produce short sentences. Extension challenge: describe functions and relationships.",
+    "resources": {
+      "main": "",
+      "game": "",
+      "guide": "",
+      "exit": ""
+    },
+    "date": "",
+    "time": "",
+    "status": "planned"
+  },
+  {
+    "id": 3,
+    "title": "Medical environments & anatomical orientation",
+    "grammar": "There is/are; prepositions of place; possessives",
+    "vocabulary": "Hospital departments, laboratory, examination room; superior, inferior, medial, lateral",
+    "reading": "Read a hospital directory and a short spatial description.",
+    "listening": "Follow directions in a healthcare setting and a brief diagram explanation.",
+    "speaking": "Describe a workplace and locate a structure.",
+    "practice": "Guided practice: in/on/near and there is/are. Extension challenge: compare locations and clarify relationships.",
+    "resources": {
+      "main": "",
+      "game": "",
+      "guide": "",
+      "exit": ""
+    },
+    "date": "",
+    "time": "",
+    "status": "planned"
+  },
+  {
+    "id": 4,
+    "title": "How the body works",
+    "grammar": "Present Simple; have/has; frequency adverbs",
+    "vocabulary": "Heart, lungs, muscles, joints; pump, contract, support",
+    "reading": "Find subject, verb and key function in an educational paragraph.",
+    "listening": "Recognize stressed verbs in a short explanation of organ functions.",
+    "speaking": "Explain a routine and the function of a structure.",
+    "practice": "Guided practice: affirmative and negative patterns. Extension challenge: connected explanations with frequency and reasons.",
+    "resources": {
+      "main": "",
+      "game": "",
+      "guide": "",
+      "exit": ""
+    },
+    "date": "",
+    "time": "",
+    "status": "planned"
+  },
+  {
+    "id": 5,
+    "title": "Ask, listen and clarify",
+    "grammar": "Do/does; WH- questions; polite requests",
+    "vocabulary": "Lecture, slide, diagram, terminology, clarification",
+    "reading": "Identify questions and answers in a short academic exchange.",
+    "listening": "Recognize question intonation and clarification phrases.",
+    "speaking": "Ask for repetition, check understanding and ask a follow-up.",
+    "practice": "Guided practice: question templates. Extension challenge: spontaneous follow-ups and paraphrasing.",
+    "resources": {
+      "main": "",
+      "game": "",
+      "guide": "",
+      "exit": ""
+    },
+    "date": "",
+    "time": "",
+    "status": "planned"
+  },
+  {
+    "id": 6,
+    "title": "Health, routines & demonstrations",
+    "grammar": "Present Continuous; present vs. ongoing actions",
+    "vocabulary": "Health habits, exercise, examination, movement, demonstration",
+    "reading": "Match captions to everyday health activities and a movement diagram.",
+    "listening": "Follow a short health education talk and notice contractions.",
+    "speaking": "Describe current activities and explain a simple movement.",
+    "practice": "Guided practice: is/are + -ing. Extension challenge: contrast usual habits and current actions.",
+    "resources": {
+      "main": "",
+      "game": "",
+      "guide": "",
+      "exit": ""
+    },
+    "date": "",
+    "time": "",
+    "status": "planned"
+  },
+  {
+    "id": 7,
+    "title": "Comparing health information",
+    "grammar": "Comparatives; superlatives; because",
+    "vocabulary": "Health indicators, age, frequency, length, size, anatomical structures",
+    "reading": "Identify comparisons in a short health research paragraph.",
+    "listening": "Listen for than, more and contrastive stress.",
+    "speaking": "Compare two health indicators or anatomical structures and explain a difference.",
+    "practice": "Guided practice: -er and more patterns. Extension challenge: precise comparisons and reasons.",
+    "resources": {
+      "main": "",
+      "game": "",
+      "guide": "",
+      "exit": ""
+    },
+    "date": "",
+    "time": "",
+    "status": "planned"
+  },
+  {
+    "id": 8,
+    "title": "From observations to evidence",
+    "grammar": "Past Simple; common regular and irregular verbs",
+    "vocabulary": "Study, sample, observe, measure, findings",
+    "reading": "Identify what researchers did in a simplified study summary.",
+    "listening": "Listen to a short report and sequence events; notice -ed endings.",
+    "speaking": "Describe a past teaching experience or study observation.",
+    "practice": "Guided practice: frequent past forms with a timeline. Extension challenge: summarize methods and results.",
+    "resources": {
+      "main": "",
+      "game": "",
+      "guide": "",
+      "exit": ""
+    },
+    "date": "",
+    "time": "",
+    "status": "planned"
+  },
+  {
+    "id": 9,
+    "title": "Reading a scientific article",
+    "grammar": "Noun phrases; connectors; present vs. past in articles",
+    "vocabulary": "Abstract, objective, methods, results, conclusion",
+    "reading": "Skim a medical research abstract excerpt for purpose and main finding; scan for terms.",
+    "listening": "Listen to a short oral summary and compare it with the text.",
+    "speaking": "Explain one key idea in your own words.",
+    "practice": "Guided practice: adapted text, glossary and prompts. Extension challenge: short authentic excerpt and paraphrase.",
+    "resources": {
+      "main": "",
+      "game": "",
+      "guide": "",
+      "exit": ""
+    },
+    "date": "",
+    "time": "",
+    "status": "planned"
+  },
+  {
+    "id": 10,
+    "title": "Listening to international lectures",
+    "grammar": "Signal words; sequencing; clarification expressions",
+    "vocabulary": "First, next, in contrast, therefore, key point",
+    "reading": "Read a lecture outline and predict vocabulary.",
+    "listening": "Listen in stages: gist, details, transcript check; use different speaker accents.",
+    "speaking": "Summarize a key point and ask a lecturer a question.",
+    "practice": "Guided practice: short segmented audio. Extension challenge: longer clip with reduced support.",
+    "resources": {
+      "main": "",
+      "game": "",
+      "guide": "",
+      "exit": ""
+    },
+    "date": "",
+    "time": "",
+    "status": "planned"
+  },
+  {
+    "id": 11,
+    "title": "Teaching medical concepts in English",
+    "grammar": "Imperatives; can/could; sequencing expressions",
+    "vocabulary": "Identify, label, point to, distinguish, describe",
+    "reading": "Read instructions and organize a lesson sequence.",
+    "listening": "Follow a short classroom explanation and identify instruction verbs.",
+    "speaking": "Deliver a brief diagram-based micro-lesson.",
+    "practice": "Guided practice: guided 30–60 second explanation. Extension challenge: extended explanation and questions.",
+    "resources": {
+      "main": "",
+      "game": "",
+      "guide": "",
+      "exit": ""
+    },
+    "date": "",
+    "time": "",
+    "status": "planned"
+  },
+  {
+    "id": 12,
+    "title": "Academic plans and discussion",
+    "grammar": "Going to / will; opinion phrases; because/but",
+    "vocabulary": "Conference, research interests, presentation, future study",
+    "reading": "Identify aims and plans in a short conference description.",
+    "listening": "Listen to a speaker discussing future research or teaching plans.",
+    "speaking": "Discuss plans and respond to a partner’s opinion.",
+    "practice": "Guided practice: guided going to. Extension challenge: contrast will/going to and justify plans.",
+    "resources": {
+      "main": "",
+      "game": "",
+      "guide": "",
+      "exit": ""
+    },
+    "date": "",
+    "time": "",
+    "status": "planned"
+  },
+  {
+    "id": 13,
+    "title": "Academic language in context",
+    "grammar": "Passive voice and Present Perfect: recognition first; extension if ready",
+    "vocabulary": "Is located, is composed of, has been studied, evidence",
+    "reading": "Recognize common academic patterns in an adapted anatomy excerpt.",
+    "listening": "Identify key phrases in a short research talk.",
+    "speaking": "Paraphrase a finding using language appropriate to your level.",
+    "practice": "Guided practice: recognize chunks without requiring mastery. Extension challenge: guided passive and Present Perfect practice.",
+    "resources": {
+      "main": "",
+      "game": "",
+      "guide": "",
+      "exit": ""
+    },
+    "date": "",
+    "time": "",
+    "status": "planned"
+  },
+  {
+    "id": 14,
+    "title": "Medical communication challenge",
+    "grammar": "Integrated review and individualized targets",
+    "vocabulary": "Vocabulary from the selected route",
+    "reading": "Read a new level-appropriate medical excerpt and identify its main idea.",
+    "listening": "Listen to an unfamiliar short lecture segment; report key details.",
+    "speaking": "Present a medical concept and exchange questions with your partner.",
+    "practice": "Guided practice: visual prompts and basic sentences. Extension challenge: connected summary and less scripted discussion.",
+    "resources": {
+      "main": "",
+      "game": "",
+      "guide": "",
+      "exit": ""
+    },
+    "date": "",
+    "time": "",
+    "status": "planned"
+  }
+]
+</script>
+<script>
+"use strict";
+const SESSIONS=JSON.parse(document.getElementById("hub-data").textContent);
+const BLOCKS=[{id:1,start:1,end:5,title:"Build your foundations",desc:"Construyan su identidad profesional en inglés, describan el cuerpo y formulen preguntas.",mission:"Presentarse, identificar vocabulario médico y describir una estructura o entorno."},{id:2,start:6,end:10,title:"Connect language & anatomy",desc:"Conecten gramática, salud, investigación, lectura científica y comprensión de conferencias.",mission:"Comparar información de salud, resumir una observación y reconocer la idea principal de una lecture."},{id:3,start:11,end:14,title:"Read, listen & communicate",desc:"Amplíen su lenguaje académico y practiquen exposiciones y comunicación profesional.",mission:"Dar una explicación médica breve, responder preguntas y resumir una idea académica."}];
+const TYPES=[{key:"main",label:"Main Resource",ico:"▤"},{key:"game",label:"Game Zone",ico:"◇"},{key:"guide",label:"Reference Guide",ico:"▧"},{key:"exit",label:"Exit Ticket",ico:"✓"}];
+const CHECKS=[{n:1,title:"Initial baseline",desc:"Presentación profesional y breve observación de reading, listening y speaking.",focus:["Identificar información personal y profesional","Comprender una presentación breve","Construir respuestas con verb be"]},{n:5,title:"Progress Check 1",desc:"Fundamentos y comunicación básica.",focus:["Verb be, preguntas y estructuras fundamentales","Vocabulario médico y orientación anatómica","Pedir aclaraciones y formular preguntas"]},{n:10,title:"Progress Check 2",desc:"Lectura científica y comprensión académica.",focus:["Comparaciones y lenguaje de investigación","Ideas principales y detalles en textos y audios","Resumir y formular preguntas"]},{n:14,title:"Final Challenge",desc:"Aplicación integrada de los contenidos del programa.",focus:["Comprender un fragmento académico","Explicar un concepto médico","Intercambiar preguntas y revisar próximos pasos"]}];
+const $=id=>document.getElementById(id), pad=n=>String(n).padStart(2,"0"), esc=v=>String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const blockFor=n=>BLOCKS.find(b=>n>=b.start&&n<=b.end);
+// Local PDF guides are packaged in the same directory as index.html.
+const localPDF=value=>typeof value==="string"&&/^\.\/[A-Za-z0-9_-]+\.pdf$/i.test(value);
+const validLink=value=>{if(localPDF(value))return value;try{const u=new URL(value);return (u.protocol==="https:"||u.protocol==="http:")?u.href:null}catch{return null}};
+const count=s=>TYPES.filter(t=>validLink(s.resources[t.key])).length;
+const state=s=>s.status==="completed"?["Completada","done"]:s.status==="scheduled"||s.date?["Programada","ready"]:["Por confirmar",""];
+const pill=s=>{let [name,style]=state(s);return '<span class="pill '+style+'">'+name+'</span>'};
+const lessonNum=s=>'<span class="session-num">'+pad(s.id)+'</span>';
+const blockHeading=b=>'<div class="block-heading"><span class="blocknum">'+pad(b.id)+'</span><div><h3>'+esc(b.title)+'</h3><small>Sessions '+pad(b.start)+'–'+pad(b.end)+'</small></div></div>';
+const total=SESSIONS.reduce((sum,s)=>sum+count(s),0), totalPossible=SESSIONS.length*TYPES.length;
+$("hero-count").textContent=total+" / "+totalPossible;$("release-meter").setAttribute("aria-valuenow",total);$("release-meter").setAttribute("aria-valuemax",totalPossible);$("release-meter").firstElementChild.style.width=(total/totalPossible*100)+"%";
+$("resource-counter").textContent=total+" de "+totalPossible+" recursos publicados";
+$("completed-count").textContent=SESSIONS.filter(s=>s.status==="completed").length+" / "+SESSIONS.length;
+const completed=SESSIONS.filter(s=>s.status==="completed").length;
+function updateMeter(id,label,value,max){$(label).textContent=value+" / "+max;$(id).setAttribute("aria-valuenow",value);$(id).setAttribute("aria-valuemax",max);$(id).firstElementChild.style.width=(value/max*100)+"%"}
+updateMeter("progress-sessions-meter","progress-sessions-label",completed,SESSIONS.length);updateMeter("progress-resources-meter","progress-resources-label",total,totalPossible);
+$("progress-rows").innerHTML=SESSIONS.map(s=>'<tr><td>'+pad(s.id)+'</td><td class="schedule-name">'+esc(s.title)+'</td><td>'+esc(s.speaking)+'</td><td>'+pill(s)+'</td></tr>').join("");
+const next=SESSIONS.find(s=>s.status!=="completed");if(next){$("next-title").textContent=next.title;$("next-caption").textContent="Session "+pad(next.id)+" · "+blockFor(next.id).title;$("next-update").textContent=(next.date?next.date+" · "+next.time+" (hora de Perú). ":"")+(count(next)?count(next)+" de 4 recursos publicados para esta sesión.":"Los materiales se habilitarán sesión a sesión.")}else{$("next-title").textContent="Program completed";$("next-caption").textContent="Review your learning journey";$("next-update").textContent="Vuelvan a los materiales para reforzar lo aprendido."}
+$("block-overview").innerHTML=BLOCKS.map(b=>'<div class="card accent"><div class="eyebrow">Block '+pad(b.id)+' · Sessions '+pad(b.start)+'–'+pad(b.end)+'</div><h3>'+esc(b.title)+'</h3><p>'+esc(b.desc)+'</p></div>').join("");
+$("path-content").innerHTML=BLOCKS.map(b=>blockHeading(b)+'<div class="lessons">'+SESSIONS.filter(s=>blockFor(s.id)===b).map(s=>'<details class="lesson" id="lesson-'+s.id+'"><summary>'+lessonNum(s)+'<div class="lesson-name">'+esc(s.title)+'<small>'+esc(s.grammar)+'</small></div></summary><div class="lesson-body">'+[["Language toolkit",s.grammar],["Medical & academic vocabulary",s.vocabulary],["Scientific reading",s.reading],["Listening & pronunciation",s.listening],["Flexible practice",s.practice]].map(([k,v])=>'<p><span class="label">'+esc(k)+'</span>'+esc(v)+'</p>').join("")+'<div class="goal"><span class="label">Speaking goal</span><p>'+esc(s.speaking)+'</p></div>'+([5,10,14].includes(s.id)?'<span class="pill final">'+(s.id===14?"Final Challenge":"Progress Check")+'</span>':"")+'<button class="secondary" data-session="'+s.id+'">Ver recursos de esta sesión →</button></div></details>').join("")+'</div>').join("");
+let filter="all",query="";
+function renderResources(){const norm=v=>String(v).normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();const q=norm(query.trim());let selected=SESSIONS.filter(s=>(filter==="all"||(filter==="available"&&count(s)>0)||(filter==="pending"&&count(s)<4))&&(!q||norm(pad(s.id)+" "+s.id+" "+s.title+" "+s.grammar+" "+s.vocabulary+" "+blockFor(s.id).title).includes(q)));
+$("resource-results").textContent=selected.length+" de "+SESSIONS.length+" sesiones";
+$("resource-list").innerHTML=selected.length?selected.map(s=>'<article class="resource-card" id="resource-'+s.id+'"><div class="resource-top">'+lessonNum(s)+'<div><h3>'+esc(s.title)+'</h3><small>'+esc(blockFor(s.id).title)+(s.date?' · '+esc(s.date)+' · '+esc(s.time):'')+'</small></div><span class="count">'+count(s)+'/4</span></div><div class="resource-buttons">'+TYPES.map(t=>{const url=validLink(s.resources[t.key]);const isDownload=t.key==="guide"&&localPDF(url);const inside='<span aria-hidden="true">'+t.ico+'</span><span>'+t.label+'</span><span class="lock" aria-hidden="true">'+(isDownload?"↓":url?"↗":"🔒")+'</span>';return url?'<a class="resource-button active" href="'+esc(url)+'" '+(isDownload?'download="'+esc(url.slice(2))+'"':'target="_blank" rel="noopener noreferrer"')+' aria-label="'+t.label+', Session '+pad(s.id)+(isDownload?' (descargar PDF)':' (abre otra pestaña)')+'">'+inside+'</a>':'<button type="button" class="resource-button" disabled title="Pendiente de publicación" aria-label="'+t.label+', Session '+pad(s.id)+', pendiente de publicación">'+inside+'</button>'}).join("")+'</div></article>').join(""):'<div class="empty" style="grid-column:1/-1">No hay sesiones que coincidan con esta búsqueda.</div>'}
+function setFilter(f){filter=f;document.querySelectorAll("[data-filter]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.filter===f)));renderResources()}
+$("resource-search").addEventListener("input",e=>{query=e.target.value;renderResources()});document.querySelectorAll("[data-filter]").forEach(b=>b.addEventListener("click",()=>setFilter(b.dataset.filter)));renderResources();
+$("checkpoint-list").innerHTML=CHECKS.map(c=>{let s=SESSIONS.find(s=>s.id===c.n);return '<div class="card check-card"><span class="pill '+(c.n===14?"final":"")+'">Session '+pad(c.n)+'</span><h3>'+esc(c.title)+'</h3><p>'+esc(c.desc)+'</p><ul>'+c.focus.map(f=>'<li>'+esc(f)+'</li>').join("")+'</ul><div style="margin-top:14px">'+pill(s)+'</div></div>'}).join("");
+$("missions").innerHTML=BLOCKS.map(b=>'<div class="step"><b>'+pad(b.id)+'</b><div><strong>'+esc(b.title)+'</strong><p>'+esc(b.mission)+'</p></div></div>').join("");
+$("schedule-rows").innerHTML=SESSIONS.map(s=>'<tr><td>'+pad(s.id)+'</td><td class="schedule-name">'+esc(s.title)+'</td><td>'+esc(s.date||"Por confirmar")+'</td><td>'+esc(s.time||"—")+'</td><td>'+pill(s)+'</td></tr>').join("");
+const tabs=[...document.querySelectorAll('[role="tab"]')];
+function openTab(id,{hash=true,scroll=true}={}){if(!tabs.some(t=>t.getAttribute("aria-controls")===id))id="home";tabs.forEach(t=>{const sel=t.getAttribute("aria-controls")===id;t.setAttribute("aria-selected",String(sel));t.tabIndex=sel?0:-1;$(t.getAttribute("aria-controls")).hidden=!sel});if(hash&&location.hash!=="#"+id)history.replaceState(null,"","#"+id);if(scroll)window.scrollTo({top:0,behavior:"auto"});const active=$("tab-"+id);active.scrollIntoView({block:"nearest",inline:"nearest",behavior:"auto"})}
+tabs.forEach((t,i)=>{t.addEventListener("click",()=>openTab(t.getAttribute("aria-controls")));t.addEventListener("keydown",e=>{let j;if(e.key==="ArrowRight")j=(i+1)%tabs.length;else if(e.key==="ArrowLeft")j=(i-1+tabs.length)%tabs.length;else if(e.key==="Home")j=0;else if(e.key==="End")j=tabs.length-1;else return;e.preventDefault();openTab(tabs[j].getAttribute("aria-controls"));tabs[j].focus()})});
+document.addEventListener("click",e=>{let go=e.target.closest("[data-go]");if(go)openTab(go.dataset.go);let btn=e.target.closest("[data-session]");if(btn){openTab("resources");query="";$("resource-search").value="";setFilter("all");document.getElementById("resource-"+btn.dataset.session)?.scrollIntoView({block:"center",behavior:"smooth"})}});
+$("expand-all").addEventListener("click",()=>{const list=[...document.querySelectorAll(".lesson")];const expand=list.some(d=>!d.open);list.forEach(d=>d.open=expand);$("expand-all").textContent=expand?"Contraer todas":"Expandir todas"});
+window.addEventListener("hashchange",()=>openTab(location.hash.slice(1),{hash:false}));openTab(location.hash.slice(1)||"home",{hash:false,scroll:false});
+</script>
+</body>
+</html>
